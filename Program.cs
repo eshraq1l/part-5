@@ -26,3 +26,28 @@ class Program20
         }
     }
 }///////////////////////////////////////////////
+//solve task 2
+class Program21
+{
+    static void Main21()
+    {
+        Console.WriteLine("-- Dynamic To-Do List --");
+
+        List<string> toDoItems = new List<string>();
+
+        for (int taskCounter = 1; taskCounter <= 5; taskCounter++)
+        {
+            Console.Write("Enter task #{taskCounter}: ");
+            string taskEntry = Console.ReadLine()!;
+            toDoItems.Add(taskEntry);
+        }
+
+        Console.WriteLine("\nYour to-do list:");
+        int displayNumber = 1;
+        foreach (string toDoItem in toDoItems)
+        {
+            Console.WriteLine("{displayNumber}. {toDoItem}");
+            displayNumber++;
+        }
+    }
+}//////////////////////////////////////////////
